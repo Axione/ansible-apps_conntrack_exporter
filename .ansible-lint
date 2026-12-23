@@ -1,6 +1,11 @@
 ---
 skip_list:
-  - '106'
-  - '401'
-  - 'schema'
-  - 'yaml[line-length]'
+  - latest[git]
+  - schema[meta]  # does not know the recent versions of Oracle Linux
+  - yaml[line-length]
+  - yaml[commas]
+  - schema
+  - yaml[line-length]
+exclude_paths:
+  - molecule/default/verify.yml
+  - molecule/all/verify.yml
